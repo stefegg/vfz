@@ -4,7 +4,7 @@
   "description": "vengeance for zul'jin!",
   "main": "index.js",
   "scripts": {
-    "start": "serve ./public",
+    "start": "serve ./docs",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "Stefegg",

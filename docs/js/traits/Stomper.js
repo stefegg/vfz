@@ -1,6 +1,6 @@
 import {Sides, Trait} from '../Entity.js';
 
-const stompSound = new Audio('../sounds/die.wav')
+const stompSound = new Audio('sounds/die.wav')
 
 
 export default class Stomper extends Trait {

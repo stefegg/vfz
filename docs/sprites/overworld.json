@@ -1,6 +1,6 @@
 {
 
-  "imageURL" : "/image/tiles.png",
+  "imageURL" : "image/tiles.png",
   "tileW": 16,
   "tileH": 16,
 

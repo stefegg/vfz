@@ -1,7 +1,7 @@
 import {Sides, Trait} from '../Entity.js';
 
-const dieSound = new Audio('../sounds/die.wav')
-const revSound = new Audio('../sounds/revive.wav')
+const dieSound = new Audio('sounds/die.wav')
+const revSound = new Audio('sounds/revive.wav')
 
 export default class Killable extends Trait {
   constructor() {

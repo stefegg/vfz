@@ -1,7 +1,7 @@
 import Keyboard from './KeyboardState.js';
 
 export function setupKeyboard(trollio) {
-  const gameSong = new Audio('../sounds/song.wav');
+  const gameSong = new Audio('sounds/song.wav');
   gameSong.loop = true;
 
   const input = new Keyboard();

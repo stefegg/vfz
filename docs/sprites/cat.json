@@ -1,24 +1,24 @@
 {
-  "imageURL": "/image/characters.gif",
+  "imageURL": "image/characters.gif",
 
   "frames": [
     {
       "name": "walk-1",
-      "rect": [277, 206, 16, 24]
+      "rect": [296, 187, 16, 16]
     },
     {
       "name": "walk-2",
-      "rect": [258, 206, 16, 24]
+      "rect": [315, 187, 16, 16]
     },
     {
       "name":"flat",
-      "rect": [239, 206, 16, 24]
+      "rect": [277, 187, 16, 16]
     }
   ],
   "animations": [
     {
       "name": "walk",
-      "frameLen": 0.50,
+      "frameLen": 0.15,
       "frames": [
         "walk-1",
         "walk-2"

@@ -1,6 +1,6 @@
 import {Sides, Trait} from '../Entity.js';
 
-const jumpSound = new Audio('../sounds/jump.wav')
+const jumpSound = new Audio('sounds/jump.wav')
 
 
 export default class Jump extends Trait {
